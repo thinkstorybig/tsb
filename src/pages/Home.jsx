@@ -23,7 +23,7 @@ const Home = () => {
         
         <div className="container flex-col items-center">
           <h1 className="text-huge font-serif" style={{ marginBottom: '1.5rem', color: 'var(--color-text-main)' }}>
-            Think Story Big
+            이야기를 크게 생각하세요
           </h1>
           <h2 className="text-subtitle font-serif delay-100 animate-fade-in" style={{ marginBottom: '1.5rem', fontSize: '2rem', color: 'var(--color-accent)' }}>
             삶은 하나의 이야기입니다

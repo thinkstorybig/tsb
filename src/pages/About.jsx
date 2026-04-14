@@ -63,9 +63,7 @@ const About = () => {
             
             <h3 className="font-serif text-subtitle" style={{ color: 'var(--color-accent-strong)' }}>학업 및 준비기 (신학적 뿌리)</h3>
             <p className="text-body-large" style={{ marginTop: '1rem', color: 'var(--color-text-main)' }}>
-              고등학교 2학년 시절, 설교를 통해 인격적으로 예수님을 영접하며 신학의 길을 결심했습니다. 
-              30세 늦은 나이에 이스라엘로 유학을 떠나 석사 학위를 받았으며, 미국에서 학문의 깊이를 다졌습니다. 
-              경제적 어려움 속에서도 이름 모를 후원자들의 사랑으로 기적처럼 학업을 마칠 수 있었습니다.
+              고등학교 2학년 시절, 말씀을 통해 인격적으로 예수님을 영접하며 신학의 길을 결심했습니다. 30세 늦은 나이에 이스라엘로 유학을 떠나 석사 학위를 받았으며, 미국에서 학문의 깊이를 다졌습니다. 경제적 어려움 속에서도 후원자들의 사랑으로 기적처럼 학업을 마칠 수 있었습니다.
             </p>
           </div>
 
@@ -76,9 +74,7 @@ const About = () => {
             
             <h3 className="font-serif text-subtitle" style={{ color: 'var(--color-accent-strong)' }}>교육자로서의 삶 (21년)</h3>
             <p className="text-body-large" style={{ marginTop: '1rem', color: 'var(--color-text-main)' }}>
-              건국대학교 히브리학과 교수로 21년간 재직하며 후학을 양성했습니다. 
-              기독 교수 모임 '킹덤 빌더(Kingdom Builder)'를 결성하고, 외국인 학생들을 위한 '글로벌 비전센터'를 설립하는 등 
-              일반 대학 캠퍼스에 성경적 세계관을 전파하기 위해 헌신했습니다.
+              건국대학교 히브리학과와 문화콘텐츠학과 교수로 21년간 재직하며 후학을 양성했습니다. 기독 교수 모임 '킹덤 빌더(Kingdom Builder)'를 결성하고, 외국인 학생들을 위한 '글로벌 비전센터'를 설립하는 등 일반 대학 캠퍼스에 성경적 세계관을 전파하기 위해 헌신했습니다.
             </p>
           </div>
 
@@ -87,12 +83,9 @@ const About = () => {
             <div style={{ position: 'absolute', left: '-5px', top: '10px', width: '10px', height: '10px', borderRadius: '50%', background: 'var(--color-accent)' }} />
             <div style={{ position: 'absolute', left: '-1px', top: '25px', width: '2px', height: 'calc(100% + 2rem)', background: 'var(--color-text-muted)', opacity: 0.2 }} />
             
-            <h3 className="font-serif text-subtitle" style={{ color: 'var(--color-accent-strong)' }}>목회자로서의 사역 (조치원성결교회 12년6개월)</h3>
+            <h3 className="font-serif text-subtitle" style={{ color: 'var(--color-accent-strong)' }}>목회자로서의 사역 (조치원성결교회 12년 6개월)</h3>
             <p className="text-body-large" style={{ marginTop: '1rem', color: 'var(--color-text-main)' }}>
-              교수 퇴임 후 현재 조치원성결교회 담임목사로 부임하여 12년6개월째 섬기고 있습니다. 
-              순교자 김동훈 전도사의 역사를 발굴하고, 무릎 꿇는 새벽예배를 회복시켰습니다. 
-              '예수님과의 만남-동행-동역'의 제자 훈련 시스템 등 말씀 중심의 목회를 전개하며, 
-              나아가 KHN(Korea Hope Network) 회장 등을 역임하며 사회에 선한 영향력을 끼치는 것에 집중하고 있습니다.
+              교수 퇴임 후 조치원성결교회 담임목사로 부임하여 12년 6개월 섬겼습니다. 순교자 김동훈 전도사의 역사를 발굴하고, 무릎 꿇는 새벽예배를 회복시켰습니다. ‘예수님의 이야기는 우리들의 이야기입니다’를 교회 목표로 제시하고, 목회 현장에서 예수님의 이야기를 실현하고자 헌신하였습니다. '예수님과의 만남-동행-동역'의 제자 훈련 시스템 등 말씀 중심의 목회를 전개하며, 나아가 KHN 회장 등을 역임하며 사회에 선한 영향력을 끼치는 일에 집중하였습니다.
             </p>
           </div>
 
@@ -102,10 +95,7 @@ const About = () => {
             
             <h3 className="font-serif text-subtitle" style={{ color: 'var(--color-accent-strong)' }}>세 번째 산을 오르며 (Think Story Big)</h3>
             <p className="text-body-large" style={{ marginTop: '1rem', color: 'var(--color-text-main)' }}>
-              학자로서 치열하게 진리를 탐구하던 첫 번째 산, 목회자로서 영혼을 돌보고 헌신하던 두 번째 산을 지나 이제 새로운 세 번째 산을 오릅니다. 
-              'Think Story Big'은 그동안 쌓아온 지성과 영성, 모든 통찰과 역량을 통합하여 세상과 소통하는 여정입니다. 
-              단순히 지식을 전하는 것을 넘어, 사람들 각자의 삶에 숨겨진 보석 같은 이야기들을 발견하고, 
-              어떻게 훌륭한 성품과 바른 선택이 은혜로운 인생의 서사로 빚어지는지를 나누며 더 깊고 넓은 선한 영향력을 펼쳐가고자 합니다.
+              학자로서 치열하게 진리를 탐구하던 첫 번째 산, 목회자로서 영혼을 돌보고 헌신하던 두 번째 산을 지나 이제 새로운 세 번째 산을 오릅니다. 'Think Story Big'은 그동안 쌓아온 지성과 영성, 모든 통찰과 역량을 통합하여 세상과 소통하는 여정입니다. 단순히 지식을 전하는 것을 넘어, 사람들 각자의 삶에 숨겨진 보석 같은 이야기들을 발견하고, 어떻게 훌륭한 성품과 바른 선택이 은혜로운 인생의 서사로 빚어지는지를 나누며 더 깊고 넓은 선한 영향력을 펼쳐가고자 합니다.
             </p>
           </div>
 
